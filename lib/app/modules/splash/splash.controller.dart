@@ -2,6 +2,7 @@ import 'package:get/get.dart';
 import 'package:study_vn/app/base/base.controller.dart';
 import 'package:study_vn/core/values/app.constants.dart';
 
+import '../../routes/app.routes.dart';
 import '../../services/base.api.service.dart';
 
 class SplashBinding extends Bindings {
@@ -27,6 +28,10 @@ class SplashController extends BaseController {
     Future.delayed(const Duration(seconds: 1), () {
       counter.value--;
     });
+  }
+
+  void nextScreen() {
+    Get.offNamed(AppRoutes.onboarding);
   }
 
   Future<void> fetchPosts() async {

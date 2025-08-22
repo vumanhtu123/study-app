@@ -22,6 +22,13 @@ class MyApp extends StatelessWidget {
           debugShowCheckedModeBanner: false,
           initialRoute: AppPages.initial,
           getPages: AppPages.routes,
+          theme: ThemeData(
+            fontFamily: 'WorkSans',
+            textTheme: const TextTheme(
+              bodyMedium: TextStyle(fontSize: 16),
+              titleLarge: TextStyle(fontWeight: FontWeight.normal),
+            ),
+          ),
         );
       },
     );
