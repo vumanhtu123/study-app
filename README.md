@@ -1,16 +1,53 @@
-# study_vn
+Project study app
 
-A new Flutter project.
+lib/
+│
+├── main.dart
+├── app/                        # Entry point, theme, routes, di
+│   ├── di/                     # Dependency Injection (get_it, injectable)
+│   │   ├── di.dart
+│   │   └── di.config.dart
+│   ├── router/                 # AppRouter, route config
+│   └── theme/                  # Colors, TextStyles
+│
+├── core/                       # Tầng core dùng chung
+│   ├── bloc/                   # Base Cubit, Base State
+│   │   ├── base_cubit.dart
+│   │   └── base_state.dart
+│   ├── constants/              # App constants (keys, API base url, etc.)
+│   ├── utils/                  # Helpers, formatters, validators
+│   ├── error/                  # Exception, Failure, Error Handler
+│   └── network/                # API client, Dio config, Interceptors
+│
+├── data/                       # Tầng Data
+│   ├── models/                 # Model mapping (JSON → Dart object)
+│   │   └── user_model.dart
+│   ├── repositories/           # Repository: triển khai gọi API / local
+│   │   └── auth_repository.dart
+│   └── datasources/            # Source: remote (API), local (Hive, SQLite)
+│       ├── auth_remote.dart
+│       └── auth_local.dart
+│
+├── domain/                     # Tầng Domain (optional, nếu muốn clean)
+│   ├── entities/               # Entities: business object
+│   └── usecases/               # Business logic (login, logout, etc.)
+│
+└── presentation/               # Tầng UI
+├── features/
+│   ├── auth/               # Mỗi feature một folder
+│   │   ├── cubit/
+│   │   │   ├── auth_cubit.dart
+│   │   │   └── auth_state.dart
+│   │   ├── pages/
+│   │   │   └── login_page.dart
+│   │   └── widgets/
+│   │       └── login_form.dart
+│   ├── home/
+│   │   ├── cubit/
+│   │   └── pages/
+│   └── ...
+├── common/                 # Widget dùng chung: Button, Input, Loader
+└── app_cubit/              # Cubit quản lý state toàn app (auth, theme)
 
-## Getting Started
+flutter pub run build_runner build --delete-conflicting-outputs
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
