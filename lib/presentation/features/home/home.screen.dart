@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:study_vn/presentation/home/cubit/home.state.dart';
 
 import 'cubit/home.cubit.dart';
+import 'cubit/home.state.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});

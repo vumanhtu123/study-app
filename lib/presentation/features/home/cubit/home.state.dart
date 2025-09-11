@@ -1,5 +1,4 @@
-
-import '../../../core/bloc/base.state.dart';
+import '../../../../core/bloc/base.state.dart';
 
 class AuthState extends BaseState {
   final String? userId;

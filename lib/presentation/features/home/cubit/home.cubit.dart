@@ -1,6 +1,6 @@
 import 'package:injectable/injectable.dart';
 
-import '../../../core/bloc/base.cubit.dart';
+import '../../../../core/bloc/base.cubit.dart';
 import 'home.state.dart';
 
 @injectable
