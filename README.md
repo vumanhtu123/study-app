@@ -51,3 +51,10 @@ lib/
 
 flutter pub run build_runner build --delete-conflicting-outputs
 
+Singleton: chỉ tạo một instance duy nhất và dùng lại cho mọi nơi.
+
+Factory: luôn tạo instance mới mỗi lần bạn yêu cầu.
+
+Design Pattern Dependency Injection: Là cách đưa phụ thuộc (dependency) từ ngoài vào class, thay vì class đó tự tạo.
+
+DI chỉ là cơ chế quản lý và cung cấp đối tượng.

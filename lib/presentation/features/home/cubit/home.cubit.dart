@@ -16,4 +16,14 @@ class AuthCubit extends BaseCubit<AuthState> {
       showError(e.toString());
     }
   }
+
+  Future<void> goToOnboarding() async {
+    showLoading();
+    try {
+      await Future.delayed(const Duration(seconds: 1));
+      emit(state.copyWith(navigateToHome: true, isLoading: false, isSuccess: false));
+    } catch (e) {
+      showError(e.toString());
+    }
+  }
 }
