@@ -1,13 +1,13 @@
 import 'package:go_router/go_router.dart';
 import 'package:study_vn/presentation/features/onboarding/onboarding.screen.dart';
 
-import '../presentation/features/home/cubit/home.cubit.dart';
-import '../presentation/features/home/home.screen.dart';
+import '../presentation/features/test/cubit/test.cubit.dart';
+import '../presentation/features/test/test.screen.dart';
 
 class AppRouter {
   static GoRouter router(AuthCubit authCubit) {
     return GoRouter(
-      initialLocation: '/login',
+      initialLocation: '/onboarding',
       // refreshListenable: GoRouterRefreshStream(authCubit.stream),
       routes: [
         GoRoute(
@@ -28,7 +28,7 @@ class AppRouter {
         // final loggingIn = state.matchedLocation == '/login';
         //
         // if (!isLoggedIn && !loggingIn) return '/login'; // chưa login thì về login
-        // if (isLoggedIn && loggingIn) return '/home';   // đã login rồi mà vẫn vào login thì chuyển home
+        // if (isLoggedIn && loggingIn) return '/test';   // đã login rồi mà vẫn vào login thì chuyển test
         return null; // không đổi route
       },
     );

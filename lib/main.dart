@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:study_vn/app/di/di.dart';
-import 'package:study_vn/presentation/features/home/cubit/home.cubit.dart';
+import 'package:study_vn/presentation/features/test/cubit/test.cubit.dart';
 
 import 'core/routes.dart';
 
